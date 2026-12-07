@@ -1,0 +1,35 @@
+{
+  "task": "hotpotqa_bridge",
+  "protocol": "a",
+  "direction": "qwen3_4b_to_0.6b",
+  "completed_rows": 5918,
+  "processed_rows_this_run": 5918,
+  "checkpoint": "/mnt/hd2/lewis/Subproblem4UnifiedReproduction/experiments/stage1/converters/dense_gsm8k_math_algebra_arc_c/m3_sender_qwen3_4b__receiver_qwen3_0.6b/phase2.pt",
+  "checkpoint_phase": 2,
+  "config": "/home/lewis/Subproblem4UnifiedReproduction/configs/stage1/converters/dense_gsm8k_math_algebra_arc_c/m3_sender_qwen3_4b__receiver_qwen3_0.6b.json",
+  "input": "/mnt/hd2/lewis/Subproblem4UnifiedReproduction/data/canonical/eval/hotpotqa_bridge_validation.jsonl",
+  "max_new_tokens": 64,
+  "max_prompt_tokens": null,
+  "prompt_truncation_enabled": false,
+  "quality_means": {
+    "exact_match": 0.00388644812436634,
+    "f1": 0.12764766547513678
+  },
+  "timing_means_ms": {
+    "source_prefill_ms": 245.46793496330753,
+    "adapter_conversion_ms": 42.97639450474178,
+    "receiver_prefill_ms": 86.55141304457014,
+    "receiver_decode_ms": 679.9652562858528,
+    "total_compute_ms": 1058.0507264515506
+  },
+  "adapter_parameters": 235856096,
+  "adapter_weight_bytes": 471793803,
+  "device": "NVIDIA GeForce RTX 3090",
+  "dtype": "bfloat16",
+  "phase2_protocol_a_probability": 0.5,
+  "phase2_protocol_c_probability": 0.5,
+  "logical_payload": "complete transformed receiver-compatible KV cache",
+  "cache_group_selection": false,
+  "receiver_thinking_enabled": false,
+  "network_time_included": false
+}

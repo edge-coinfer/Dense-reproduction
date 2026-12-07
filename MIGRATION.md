@@ -12,7 +12,7 @@
 - 固定提示词 ZIP、正式结果、实验计划及跨方法对比文档。
 
 三份最终 Phase-2 推理 adapter 已通过 Git LFS 纳入 `weights/`。模型、规范化数据、
-Phase-1/可恢复训练状态和逐样本结果不进入 Git，完整清单见
+Phase-1/可恢复训练状态作为外部资产迁移，完整清单见
 `migration/external_assets.json`。克隆后执行：
 
 ```bash
@@ -20,6 +20,8 @@ git lfs install
 git lfs pull
 python tools/verify_included_weights.py
 ```
+
+归档的逐题记录与条件合计可直接从 [results](results/README.md) 读取。外部资产清单也保留了原始运行目录的位置，以便恢复历史布局。
 
 ## 迁移流程
 

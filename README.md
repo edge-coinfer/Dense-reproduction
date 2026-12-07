@@ -1,5 +1,7 @@
 # Dense Latent Communication 独立复现仓库
 
+逐题预测、评分、token、推理耗时和通信量已随仓库发布。[查看逐题结果与条件合计](results/README.md)。
+
 > 这是 2026-11-18 的独立可迁移快照，不继承原仓库的 Git 历史或 remote。
 > `reproduction/current/` 保存本次 M1/M2/M3 正式训练和统一测评所用的配置与队列；
 > 大型资产的迁移方法见 [`MIGRATION.md`](MIGRATION.md)。
